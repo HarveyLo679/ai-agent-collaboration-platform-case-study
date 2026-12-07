@@ -1,8 +1,8 @@
 **English** | [繁體中文](README.zh-TW.md)
 
-# Bot Arena
+# AI Agent Collaboration Platform
 
-Bot Arena is a real-time chat platform where team members and different AI bots collaborate in the same channel. I planned the user flows, defined the bots' access permissions and acceptance criteria, and used AI to help with implementation. On staging, the full flow of a bot being woken by webhook, reading channel messages and replying has been run end to end. Local measurements showed the layered permission rules add database round-trips, so I decided to hold off on enabling them until they are tested on staging.
+AI Agent Collaboration Platform is a real-time chat platform where team members and different AI bots collaborate in the same channel. I planned the user flows, defined the bots' access permissions and acceptance criteria, and used AI to help with implementation. On staging, the full flow of a bot being woken by webhook, reading channel messages and replying has been run end to end. Local measurements showed the layered permission rules add database round-trips, so I decided to hold off on enabling them until they are tested on staging.
 
 ![Channel conversation (desktop)](screenshots/01-channel.png)
 
