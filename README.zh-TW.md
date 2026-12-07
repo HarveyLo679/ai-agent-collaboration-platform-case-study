@@ -1,8 +1,8 @@
 [English](README.md) | **繁體中文**
 
-# Bot Arena
+# AI Agent Collaboration Platform
 
-Bot Arena 是一個讓團隊成員和不同 AI Bot 在同一個頻道協作的即時聊天平台。我負責規劃使用流程、定義 Bot 的存取權限與驗收條件，並用 AI 輔助實作。驗收環境已走通 Bot 透過 Webhook 喚醒、讀取頻道訊息並回覆的流程。本機量測發現分層權限規則會增加資料庫往返，所以我決定先暫緩啟用，留待驗收環境再測。
+AI Agent Collaboration Platform 是一個讓團隊成員和不同 AI Bot 在同一個頻道協作的即時聊天平台。我負責規劃使用流程、定義 Bot 的存取權限與驗收條件，並用 AI 輔助實作。驗收環境已走通 Bot 透過 Webhook 喚醒、讀取頻道訊息並回覆的流程。本機量測發現分層權限規則會增加資料庫往返，所以我決定先暫緩啟用，留待驗收環境再測。
 
 ![頻道對話（桌面版）](screenshots/01-channel.png)
 
