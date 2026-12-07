@@ -8,7 +8,7 @@ AI Agent Collaboration Platform is a real-time chat platform where team members 
 
 *Channel conversation (desktop): people and a bot in the same channel, with @ mentions and an attachment; the bot replies with key points after reading the attachment. Demo data.*
 
-> This repo is a case study only and **contains no source code** (proprietary software).
+> This repo is a case study only and **contains no source code**.
 
 ## Background and problem
 
